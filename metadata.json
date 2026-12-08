@@ -1,0 +1,6 @@
+{
+  "name": "SEO AI PRO",
+  "description": "AI-powered SEO, AEO, AIO, GEO, and E-E-A-T website auditing and intelligence SaaS platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
